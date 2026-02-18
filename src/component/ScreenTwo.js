@@ -22,7 +22,7 @@ function ScreenTwo() {
   const [isBancoOpen, setIsBancoOpen] = useState(false);
 
   useEffect(() => {
-    const eventDate = new Date("february 26, 2026 21:00:00").getTime();
+    const eventDate = new Date("february 26, 2026 11:00:00").getTime();
 
     const interval = setInterval(() => {
       const now = new Date().getTime();
